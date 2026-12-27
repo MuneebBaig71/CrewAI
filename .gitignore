@@ -1,0 +1,4 @@
+my_crew1/
+**/my_crew1/
+.env
+__pycache__/
